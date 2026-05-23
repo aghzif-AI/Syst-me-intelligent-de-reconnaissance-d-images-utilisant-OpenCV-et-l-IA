@@ -1,0 +1,6 @@
+{
+  "name": "VisionOS Pro",
+  "description": "High-performance computer vision workspace with real-time YOLOv8 simulations and Gemini-powered object detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
